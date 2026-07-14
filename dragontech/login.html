@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DragonTech — Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html"><img src="Tech/DragonTech.png" alt="logo"><span>DragonTech</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="about.html">About</a>
+      <a href="cart.html">Cart</a>
+      <a class="active" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrapper">
+  <div class="auth-box">
+    <h2>Login</h2>
+    <p>Welcome back to DragonTech</p>
+
+    <form id="login-form">
+      <label>Email</label>
+      <input id="login-email" type="email" required>
+
+      <label>Password</label>
+      <input id="login-password" type="password" required>
+
+      <button class="btn" type="submit">Login</button>
+
+      <p style="margin-top:12px">
+        Don't have an account? <a href="register.html">Register</a>
+      </p>
+    </form>
+  </div>
+</main>
+
+
+  <script src="script.js"></script>
+  <script>initLogin();</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DragonTech — Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html"><img src="Tech/DragonTech.png" alt="logo"><span>DragonTech</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="about.html">About</a>
+      <a class="active" href="cart.html">Cart</a>
+      <a href="login.html">Login</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Your Cart</h2>
+    <div id="cart-list" class="cart-list"></div>
+    <div class="cart-summary">
+      <div>Subtotal: <strong id="cart-subtotal">$0.00</strong></div>
+      <button id="checkout-btn" class="btn">Checkout</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; DragonTech — Demo project</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>initCart();</script>
+</body>
+</html>

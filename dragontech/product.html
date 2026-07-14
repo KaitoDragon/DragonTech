@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>DragonTech — Product</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<header class="nav">
+			<a class="logo" href="index.html">
+				<img src="Tech/DragonTech.png" alt="logo">
+				<span>DragonTech</span>
+			</a>
+
+			<nav class="nav-links">
+				<a href="index.html">Home</a>
+				<a href="browse.html">Browse</a>
+				<a href="about.html">About</a>
+				<a href="cart.html">Cart</a>
+				<a href="login.html">Login</a>
+				<a href="#" id="logoutBtn">Logout</a>
+			</nav>
+		</header>
+
+		<main class="container">
+			<h2 class="section-title">Product Details</h2>
+
+			<div class="product-detail" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+				<div id="detail-image" style="height:360px; background-size:contain; background-repeat:no-repeat; background-position:center; border-radius:12px; border:1px solid rgba(255,255,255,0.03);">
+				</div>
+
+				<div id="detail-info"></div>
+			</div>
+		</main>
+
+		<footer>
+			<p>&copy; DragonTech — Demo project</p>
+		</footer>
+
+		<script src="script.js"></script>
+		<script>initProductPage();</script>
+	</body>
+</html>
