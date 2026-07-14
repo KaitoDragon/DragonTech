@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DragonTech — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html">
+      <img src="Tech/DragonTech.png" alt="DragonTech logo" />
+      <span>DragonTech</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="about.html">About</a>
+      <a href="cart.html">Cart (<span id="nav-cart-count">0</span>)</a>
+      <a href="login.html">Login</a>
+      <a href="#" id="logoutBtn">Logout</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-search">
+      <input id="global-search" placeholder="Search products..." />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>DragonTech</h1>
+      <p>Gaming laptops & gear. Power. Style. Dominate.</p>
+      <a class="btn" href="browse.html">Shop Now</a>
+    </section>
+
+    <section>
+      <h2 class="section-title">Featured Products</h2>
+      <div id="featured-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; DragonTech — Do An</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>initHome();</script>
+</body>
+</html>
